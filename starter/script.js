@@ -1,3 +1,4 @@
+"use strict";
 /*
 // Values and variables
 let js = "Amazing";
@@ -26,7 +27,6 @@ let myCurrentJob = "Teacher";
 let job1 = "progrmmer";
 let job2 = "teacher";
 */
-
 /*
 // Data types
 
@@ -168,7 +168,7 @@ if (birthYear <= 2000) {
 
 console.log(century);
 */
-
+/*
 // Type conversion
 const inputYear = "2003";
 console.log(Number(inputYear), inputYear);
@@ -177,6 +177,7 @@ console.log(Number(inputYear) + 18);
 console.log(Number("jonas"));
 console.log(typeof NaN);
 console.log(String(23), 23);
+
 // Tpye coercion
 console.log("I am " + 23 + " years old");
 console.log("23" - "10" - 3);
@@ -209,3 +210,206 @@ if (height) {
 } else {
   console.log("Height is not defined");
 }
+*/
+/*
+// Equality operators == vs ===
+
+const age = 18;
+
+if (age === 18) console.log("You just become an adult! (stricly)");
+
+if (age == 18) console.log("You just become an adult! (loose)");
+
+const favourite = Number(prompt("What is your favourite number?"));
+console.log(favourite);
+console.log(typeof favourite);
+
+if (favourite === 23) {
+  console.log(`Cool! ${favourite} is an amazing number!`);
+} else if (favourite === 7) {
+  console.log(`why is ${favourite} your you favourite number!`);
+} else if (favourite === 9) {
+  console.log(`why is ${favourite} your you favourite number!`);
+} else {
+  console.log("Number is not 23 or 7 or 9");
+}
+
+if (favourite !== 23) console.log("Why not 23?");
+
+
+// logical Operators
+
+const hasDriverLincecse = true;
+const hasGoodVision = false;
+console.log(hasDriverLincecse && hasGoodVision);
+console.log(hasDriverLincecse || hasGoodVision);
+console.log(!hasDriverLincecse);
+
+// if (hasDriverLincecse && hasGoodVision) {
+//   console.log("Sarah is able to drive!");
+// } else {
+//   console.log("someone else should drive...");
+// }
+
+const isTired = false;
+console.log(hasDriverLincecse && hasGoodVision && isTired);
+
+if (hasDriverLincecse && hasGoodVision && !isTired) {
+  console.log("Sarah should rest for now");
+} else {
+  console.log("someone else should drive...");
+}
+*/
+/*
+// The switch statement
+
+const day = "Thursday";
+
+switch (day) {
+  case "monday":
+    console.log("Plan course structure");
+    console.log("Go to coding meetup");
+    break;
+  case "Tuesday":
+    console.log("Prepare theory video");
+    break;
+  case "Wednesday":
+  case "Thursday":
+    console.log("Write code examples");
+    break;
+  case "Friday":
+    console.log("Record video");
+    break;
+  case "Saturday":
+  case "Sunday":
+    console.log("Enjoy the weekend");
+    break;
+  default:
+    console.log("Not a valid day");
+}
+
+// if else statament
+if (day === "monday") {
+  console.log("Plan course structure");
+  console.log("Go to coding meetup");
+} else if (day === "Tuesday") {
+  console.log("Prepare theory video");
+} else if (day === "Wednesday" || day === "Thursday") {
+  console.log("Write code examples ");
+} else if (day === "Friday") {
+  console.log("Record video");
+} else if (day === "Saturday" || day === "Sunday") {
+  console.log("Enjoy the weekend ");
+} else {
+  console.log("Not a valid day");
+}
+
+
+// Statements and expressions
+
+// Statements
+3 + 4;
+1991;
+true && false && !false;
+
+//expressions
+if (23 > 10) {
+  const str = "23 is bigger";
+}
+
+const me = "Nofisat";
+console.log(`I'm ${2037 - 2003} years old ${me}`);
+
+const age = 23;
+age >= 18
+  ? console.log("I like to drink wine")
+  : console.log("I like to drink water");
+
+const drink = age >= 18 ? "wine" : "water";
+console.log(drink);
+
+let drink2;
+if (age >= 18) {
+  drink2 = "wine";
+} else {
+  drink2 = "water";
+}
+
+console.log(drink2);
+console.log(`I like to drink ${age >= 18 ? "wine" : "water"}`);
+*/
+/*
+// .....Javascript fundamentals part2.....
+// using strict mode
+
+let hasDriversLicense = false;
+const passTest = true;
+
+if (passTest) hasDriversLicense = true;
+if (hasDriversLicense) console.log("I can drive :D");
+
+// Reserved words
+// const interface = "Audio";
+// const private = 534;
+
+// Function
+
+function logger() {
+  console.log("My name is Nofisat");
+}
+
+logger();
+logger();
+logger();
+
+// function declation
+function fruitProcessor(apples, oranges) {
+  // console.log(apples, oranges);
+  const juice = `Juice with ${apples} apples and ${oranges} oranges`;
+  return juice;
+}
+// fruitProcessor(5, 0);
+const applejuice = fruitProcessor(5, 0);
+console.log(applejuice);
+// console.log(fruitProcessor(5, 0));
+
+const appleOrangeJuice = fruitProcessor(2, 3);
+console.log(appleOrangeJuice);
+
+const num = Number("23");
+console.log(num);
+
+// Another function declation
+function calcAge1(birthYear) {
+  return 2026 - birthYear;
+}
+
+const age1 = calcAge1(2009);
+console.log(age1);
+
+// function Expression
+
+const calcAge2 = function (birthYear) {
+  return 2026 - birthYear;
+};
+
+const age2 = calcAge2(2009);
+console.log(age1, age2);
+
+// Arrow function
+// single lines of code
+const calcAge3 = (birthYear) => 2026 - birthYear;
+const age3 = calcAge3(2009);
+console.log(age3);
+
+// mores line of codes
+const yearsLeftUntilRetirement = (birthYear, firstName) => {
+  const age = 2026 - birthYear;
+  const retirement = 65 - age;
+  // return retirement;
+  return `${firstName} retires in ${retirement}`;
+};
+
+console.log(yearsLeftUntilRetirement(2009, "Rofiat"));
+console.log(yearsLeftUntilRetirement(2003, "Nofisat"));
+*/
