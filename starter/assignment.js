@@ -170,7 +170,7 @@ if (bill >= 50 && bill <= 300) {
   );
 }
 */
-
+/*
 // javascript fundamental--part2
 // Functions
 function describeCountry(country, population, capitalCity) {
@@ -228,3 +228,18 @@ const population3f = percentageOfWorld1("Portugal", 50);
 console.log(population1d);
 console.log(population2e);
 console.log(population3f);
+*/
+
+// Functions Calling Other Functions
+
+function percentageOfWorld1(populationValue) {
+  // const calcPercentage = (populationValue / 7900) * 100;
+  return (populationValue / 7900) * 100;
+}
+
+const describePopulation = function (country, population) {
+  const populationNew = percentageOfWorld1(population);
+  return `${country} has ${population} million people, which is about ${populationNew}% of the world`;
+};
+
+console.log(describePopulation("Nigeria", 1441));
